@@ -66,13 +66,12 @@ body{
     display: flex;
     justify-content: space-around;
     align-items: center;
-    gap: 20%;
 }
 
 .imagem-herois{
     height: 250px;
-    border-radius: 40%;
     width: 250px;
+    border-radius: 40%;
     margin: 0 0 0 30px;
 }
 
@@ -80,6 +79,7 @@ body{
     background-color: #FF9FC5;
     border-radius: 15px;
     padding: 0 20px 15px 20px;
+    max-width: 20%;
 }
 
 .texto-herois h2{
@@ -92,4 +92,10 @@ body{
 
 .texto-herois h4{
     font-weight: bold;
+}
+
+#imagem2{
+    border-radius: 200px;
+    width: 500px;
+    margin: 0 0 0 30px;
 }
