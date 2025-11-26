@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight: normal;
+}
+
+body{
+    background-color: rgb(255, 255, 255);
+    font-family: "roboto flex";
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+.cabecalho-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #602540;
+    color: white;
+    padding: 15px 15px 15px 15px;
+}
+
+.cabecalho-nav h3{
+    display: inline-block;
+    font-weight: normal;
+    font-size: 15px;
+    padding-left: 15px;
+}
+
+.cabecalho-nav h1{
+    font-weight: normal;
+    font-size: 30px;
+}
